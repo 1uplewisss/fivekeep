@@ -1,0 +1,21 @@
+{
+  "name": "fivekeep",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fivekeep",
+      "database_id": "b1dcc28a-4a27-4a4b-9351-49d894d05cf8",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "ENABLE_LIVE_MESSAGING": "false"
+  }
+}
